@@ -1,0 +1,436 @@
+[
+    {
+        "url": "https://goose-nest.itch.io/petsitting",
+        "image_url": "https://img.itch.zone/aW1nLzIyNzQyODQ2LnBuZw==/315x250%23c/0QM26x.png",
+        "title": "petsitting",
+        "text": "Look after your friend's beloved giant worm",
+        "author": "goose-nest",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://colourplay-games.itch.io/dressing-room",
+        "image_url": "https://img.itch.zone/aW1nLzIyNzAzOTE5LnBuZw==/315x250%23c/SxetP6.png",
+        "title": "Dressing Room",
+        "text": "You are working at a clothing store, but entering customers never leave...",
+        "author": "ColourplayGames",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://escapebox.itch.io/the-box-of-fear",
+        "image_url": "https://img.itch.zone/aW1nLzIyODE5MTA5LmdpZg==/315x250%23cm/6BMQ%2Fg.gif",
+        "title": "The Box of Fear",
+        "text": "Short Horror Game",
+        "author": "Escapebox",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://twoandahalfstudios.itch.io/a-date-with-death",
+        "image_url": "https://img.itch.zone/aW1nLzEzMjI3MDAyLnBuZw==/315x250%23c/kVaU3H.png",
+        "title": "A Date with Death",
+        "text": "Enter a week long bet against the Grim Reaper to keep your soul... and maybe fall in love along the way?",
+        "author": "Two and a Half StudiosVerified Account",
+        "genre": "Visual Novel",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://shroomychrist-studios.itch.io/bloodmoney",
+        "image_url": "https://img.itch.zone/aW1nLzIyNDMzMTYyLnBuZw==/315x250%23c/86aVEo.png",
+        "title": "BLOODMONEY!",
+        "text": "How far would you go for money?",
+        "author": "SHROOMYCHRIST",
+        "genre": "Simulation",
+        "platforms": []
+    },
+    {
+        "url": "https://thewindyproject.itch.io/father-figure",
+        "image_url": "https://img.itch.zone/aW1nLzIyNjkzMzkxLmdpZg==/315x250%23cm/TIoc32.gif",
+        "title": "Father Figure",
+        "text": "Everyone you love is gone...",
+        "author": "Windy",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://fishlicka.itch.io/juice-galaxy",
+        "image_url": "https://img.itch.zone/aW1nLzEzNDIzMDA4LnBuZw==/315x250%23c/RdYM64.png",
+        "title": "Juice Galaxy (formerly Juice World)",
+        "text": "Floppy ragdoll rpg sandbox with physics-based combat",
+        "author": "fishlicka",
+        "genre": "Role Playing",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://eqido.itch.io/the-whispers",
+        "image_url": "https://img.itch.zone/aW1nLzIyODY2NDg5LnBuZw==/315x250%23c/5GI6T1.png",
+        "title": "The Whispers (Major Update)",
+        "text": "A kid hearing whispers.",
+        "author": "EQiDo",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://alienbigcat.itch.io/deadcam",
+        "image_url": "https://img.itch.zone/aW1nLzIyMjU5NzYwLnBuZw==/315x250%23c/WH3n7D.png",
+        "title": "Deadcam (Demo)",
+        "text": "A First-Person Survival Horror",
+        "author": "Alien Big Cat",
+        "genre": "Survival",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://psytronik.itch.io/musketeer",
+        "image_url": "https://img.itch.zone/aW1nLzIxNzcxNTI3LnBuZw==/315x250%23c/2SoAgW.png",
+        "title": "Musketeer (C64)",
+        "text": "An excellent swashbuckling action-adventure for the C64!",
+        "author": "Psytronik Software",
+        "genre": "Action",
+        "platforms": []
+    },
+    {
+        "url": "https://colourplay-games.itch.io/customer-support",
+        "image_url": "https://img.itch.zone/aW1nLzIyNDA0Njg0LmpwZw==/315x250%23c/Qe4Rfs.jpg",
+        "title": "Customer Support",
+        "text": "You work at a 90's tech store and have to deal with customer support for the night...",
+        "author": "ColourplayGames",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://woyboy.itch.io/silent-residence",
+        "image_url": "https://img.itch.zone/aW1nLzIyNDUzNzk0LnBuZw==/315x250%23c/FcAAhs.png",
+        "title": "Silent Residence",
+        "text": "Play as a man suffering from schizophrenia.",
+        "author": "Woyboy",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://hopefullight.itch.io/time-traveler",
+        "image_url": "https://img.itch.zone/aW1nLzIyMzAyODY3LnBuZw==/315x250%23c/M9S8mU.png",
+        "title": "Death Loop [A Danganronpa-inspired Game]",
+        "text": "Inspired by Danganronpa and other death games",
+        "author": "Hopeful Light",
+        "genre": "Visual Novel",
+        "platforms": [
+            "web_flag",
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://harmoyena.itch.io/trainwreck",
+        "image_url": "https://img.itch.zone/aW1nLzIyODcwNTc5LnBuZw==/315x250%23c/bIetJ8.png",
+        "title": "Trainwreck",
+        "text": "Death game visual novel where you decide who lives and dies.",
+        "author": "Harmonious",
+        "genre": "Visual Novel",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple",
+            "icon-android"
+        ]
+    },
+    {
+        "url": "https://mrdrnose.itch.io/votv",
+        "image_url": "https://img.itch.zone/aW1nLzE3Mzk3NTAwLnBuZw==/315x250%23c/bAUZWd.png",
+        "title": "\"Voices Of The Void\" Pre-Alpha",
+        "text": "Gather unknown signals from deep, silent space",
+        "author": "mrdrnose",
+        "genre": "Simulation",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://mikeklubnika.itch.io/crank-it",
+        "image_url": "https://img.itch.zone/aW1nLzIyNDQ3ODY0LnBuZw==/315x250%23c/24PfM%2B.png",
+        "title": "Crank It!",
+        "text": "",
+        "author": "Mike Klubnika",
+        "genre": "",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux"
+        ]
+    },
+    {
+        "url": "https://teamlazerbeam.itch.io/shroom-and-gloom",
+        "image_url": "https://img.itch.zone/aW1nLzIyODM5OTk4LmpwZw==/315x250%23c/QQQ7w3.jpg",
+        "title": "Shroom and Gloom",
+        "text": "A first-person, roguelike deckbuilder, bursting with mushrooms and mega-combos!",
+        "author": "Team Lazerbeam",
+        "genre": "Card Game",
+        "platforms": [
+            "icon-windows8",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://snapsro.itch.io/peasant-nightmare",
+        "image_url": "https://img.itch.zone/aW1nLzIyNDM2NTU5LnBuZw==/315x250%23c/OyFM4e.png",
+        "title": "PEASANT NIGHTMARE",
+        "text": "Tend thy field and swine...",
+        "author": "Snapsro",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://mreliptik.itch.io/charons-obol",
+        "image_url": "https://img.itch.zone/aW1nLzIyNTUwNjY0LnBuZw==/315x250%23c/QWzfOs.png",
+        "title": "Charon's Obol",
+        "text": "Play a high stake game of head or tails against a mysterious opponent, in a Lovecraftian horror themed environment.",
+        "author": "MrEliptik",
+        "genre": "Adventure",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux"
+        ]
+    },
+    {
+        "url": "https://lixiangames.itch.io/late-night-mop",
+        "image_url": "https://img.itch.zone/aW1nLzEwMDg0NTk5LnBuZw==/315x250%23c/SAxj8t.png",
+        "title": "Late Night Mop",
+        "text": "A haunted house cleaning simulator.",
+        "author": "LixianGames",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://kingkittyturnip.itch.io/kkts-gooffy-little-mod",
+        "image_url": "https://img.itch.zone/aW1nLzE3NDk2Nzk0LnBuZw==/315x250%23c/6JCZh4.png",
+        "title": "NSMB Mario Vs Luigi - KKT's Gooffy little Mod (V.1.1.0)",
+        "text": "A Goofy Little Mod Of Mario Vs Luigi Online",
+        "author": "KingKittyTurnip",
+        "genre": "Platformer",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://cattrigger.itch.io/prophet",
+        "image_url": "https://img.itch.zone/aW1nLzIyMTk1NjQwLnBuZw==/315x250%23c/ZJCK0h.png",
+        "title": "PROPHET",
+        "text": "HOLD MY HAND, I'LL GUIDE YOU TO HEAVEN",
+        "author": "CatTrigger",
+        "genre": "Visual Novel",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple",
+            "icon-android"
+        ]
+    },
+    {
+        "url": "https://jonnys-games.itch.io/slide-in-the-woods",
+        "image_url": "https://img.itch.zone/aW1nLzY0NTMyNTQucG5n/315x250%23c/%2F%2B08sq.png",
+        "title": "Slide in the woods",
+        "text": "Ride it, see where it takes you.",
+        "author": "Jonny's Games",
+        "genre": "",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://sukinapan.itch.io/neptune",
+        "image_url": "https://img.itch.zone/aW1nLzIyNzE1MjA5LnBuZw==/315x250%23c/CreG1p.png",
+        "title": "neptune",
+        "text": "to you from a distant planet \u00d6\u00b4\u00d6\u00b6\u00d6\u00b8. ..\u00f0\u0093\u0082\u0083 \u00e0\u00a3\u00aa \u00d6\u00b4\u00d6\u00b6\u00d6\u00b8\u00f0\u009f\u00aa\u00bd\u00e0\u00bc\u008b\u00e0\u00bc\u0098\u00e0\u00bf\u0090",
+        "author": "sukinapan",
+        "genre": "Interactive Fiction",
+        "platforms": [
+            "web_flag"
+        ]
+    },
+    {
+        "url": "https://laceysflashgames.itch.io/laceys-flash-games",
+        "image_url": "https://img.itch.zone/aW1nLzIwMDUzMzIyLnBuZw==/315x250%23c/8Xf4YA.png",
+        "title": "Lacey's Flash Games",
+        "text": "Wake up, it's time to play!",
+        "author": "Lacey's Flashgames - Dev team",
+        "genre": "",
+        "platforms": []
+    },
+    {
+        "url": "https://racheldrawsthis.itch.io/dead-plate",
+        "image_url": "https://img.itch.zone/aW1nLzEzOTExNTU0LnBuZw==/315x250%23c/9Xjwn6.png",
+        "title": "Dead Plate",
+        "text": "60s French restaurant tycoon themed rpg horror game about a waiter and a chef",
+        "author": "racheldrawsthis",
+        "genre": "Role Playing",
+        "platforms": [
+            "icon-windows8",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://sourmiiiilk.itch.io/online-obsession",
+        "image_url": "https://img.itch.zone/aW1nLzE5NjgyMjc4LnBuZw==/315x250%23c/mdp6SI.png",
+        "title": "Online Obsession",
+        "text": "What could go wrong when you finally meet your online friend?",
+        "author": "sourmilk",
+        "genre": "Visual Novel",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://tofurocks.itch.io/blood-play-consultation",
+        "image_url": "https://img.itch.zone/aW1nLzIyMjQ2MjQ2LnBuZw==/315x250%23c/y9oorN.png",
+        "title": "Blood & Play: Consultation",
+        "text": "POV: Your Vampire BFF Asks You Some Questions",
+        "author": "tofurocks",
+        "genre": "Visual Novel",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple",
+            "icon-android"
+        ]
+    },
+    {
+        "url": "https://theshadowmaster.itch.io/atom-idle",
+        "image_url": "https://img.itch.zone/aW1nLzIyMTcyMDYyLnBuZw==/315x250%23c/mYJcqy.png",
+        "title": "Atom Idle",
+        "text": "An Idle game where you can create atoms until you get complex beings",
+        "author": "TheShadowMaster",
+        "genre": "Strategy",
+        "platforms": [
+            "web_flag"
+        ]
+    },
+    {
+        "url": "https://jokupelle.itch.io/ages-of-conflict",
+        "image_url": "https://img.itch.zone/aW1nLzk4MzM5ODkucG5n/315x250%23c/OxYdK5.png",
+        "title": "Ages of Conflict: World War Simulator",
+        "text": "Create a massive Free-For-All across multiple maps with Randomization, Statistics and History tracking",
+        "author": "JokuPelle",
+        "genre": "Simulation",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux"
+        ]
+    },
+    {
+        "url": "https://garula.itch.io/the-freak-circus",
+        "image_url": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
+        "title": "The Freak Circus",
+        "text": "18+ Yandere",
+        "author": "Garula",
+        "genre": "Visual Novel",
+        "platforms": [
+            "web_flag",
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://danieloschepkov.itch.io/overhang",
+        "image_url": "https://img.itch.zone/aW1nLzIyNzc4MDA5LnBuZw==/315x250%23c/WpOxg%2F.png",
+        "title": "OVERHANG",
+        "text": "what lives under ground..",
+        "author": "SeriousDaniel",
+        "genre": "Simulation",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://lukasatbk.itch.io/tomo-the-wildcat",
+        "image_url": "https://img.itch.zone/aW1nLzE4NzMyNjAxLnBuZw==/315x250%23c/7Oa1oY.png",
+        "title": "Tomo the Wildcat [Demo]",
+        "text": "An Azumanga Daioh platformer game starring Tomo Takino.",
+        "author": "Lukas ATBK",
+        "genre": "Adventure",
+        "platforms": [
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://piripiripiri.itch.io/overnight-interview",
+        "image_url": "https://img.itch.zone/aW1nLzIyODMxNDQxLnBuZw==/315x250%23c/h2LPNc.png",
+        "title": "Overnight Interview",
+        "text": "Retail Interview Simulator",
+        "author": "piripiripiri",
+        "genre": "Simulation",
+        "platforms": [
+            "web_flag",
+            "icon-windows8"
+        ]
+    },
+    {
+        "url": "https://teamsalvato.itch.io/ddlc",
+        "image_url": "https://img.itch.zone/aW1hZ2UvMTA2NTk5LzU4NjAxMi5naWY=/315x250%23cm/PKts8V.gif",
+        "title": "Doki Doki Literature Club!",
+        "text": "Will you write the way into her heart?",
+        "author": "Team SalvatoVerified Account",
+        "genre": "Visual Novel",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    },
+    {
+        "url": "https://rosesrot.itch.io/killer-chat",
+        "image_url": "https://img.itch.zone/aW1nLzE4MDAyMzYzLnBuZw==/315x250%23c/ASJcG4.png",
+        "title": "Killer Chat!",
+        "text": "You're a writer that's been (mistakenly) invited to a serial killer server. Uh oh.",
+        "author": "rosesrot",
+        "genre": "Visual Novel",
+        "platforms": [
+            "icon-windows8",
+            "icon-tux",
+            "icon-apple"
+        ]
+    }
+]
